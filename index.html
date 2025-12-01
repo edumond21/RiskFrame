@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Animate.css CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <title>RiskFrame</title>
+  </head>
+  <body>
+     <nav>
+      <ul class="nav nav-tabs animate__animated animate__fadeInDown">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="resources.html">Resources</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="risk.html">What is Risk?</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="training.html">Training</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="cart.html">
+            <img src="shopping-cart.png" alt="Shopping Cart" width="20" height="20">
+            Cart
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <h1 class="title animate__animated animate__fadeInDown">RiskFrame</h1>
+    <img class="logo animate__animated animate__fadeInDown" src="logo.png" alt="RiskFrame Logo" style="width: 15em; height: auto;">
+    <h2 class="animate__animated animate__fadeInDown animate__delay-1s">Find how risky your company is!</h2>
+    
+    <form class="animate__animated animate__fadeInLeft animate__delay-2s">
+      <label for="industry">Which industry does your company belong to?</label>
+      <select id="industry" onchange="calculateRisk()">
+        <option value="">Select an industry</option>
+        <option value="finance">Finance</option>
+        <option value="healthcare">Healthcare</option>
+        <option value="manufacturing">Manufacturing</option>
+      </select>
+      <br>
+
+      <label for="size">How many employees does your company have?</label>
+      <select id="size" onchange="calculateRisk()">
+        <option value="">Select</option>
+        <option value="small">Small (1–10 employees)</option>
+        <option value="medium">Medium (11–50 employees)</option>
+        <option value="large">Large (51+ employees)</option>
+      </select>
+      <br>
+
+      <label for="ai">Do you use AI in your company?</label>
+      <select id="ai" onchange="calculateRisk()">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+      <br>
+
+      <label for="training">Do you train your employees against phishing?</label>
+      <select id="training" onchange="calculateRisk()">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+      <br>
+
+      <label for="cloud">Do you store data in the cloud?</label>
+      <select id="cloud" onchange="calculateRisk()">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+      <br>
+
+      <label for="outsourcing">Do you outsource any IT functions?</label>
+      <select id="outsourcing" onchange="calculateRisk()">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+      <br>
+
+      <label for="securityTeam">Do you have a dedicated security team?</label>
+      <select id="securityTeam" onchange="calculateRisk()">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+    </form>
+
+    <div id="risk" class="animate__animated" style="margin-top:20px; font-size:1.2em; font-weight:bold;"></div>
+
+    <script src="script.js"></script>
+    <script>
+      // Optional: Animate #risk whenever it updates
+      function updateRisk(text) {
+        const riskDiv = document.getElementById("risk");
+        riskDiv.textContent = text;
+        riskDiv.classList.remove("animate__fadeIn");
+        void riskDiv.offsetWidth; // trigger reflow
+        riskDiv.classList.add("animate__fadeIn");
+      }
+    </script>
+  </body>
+</html>

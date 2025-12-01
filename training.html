@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiskFrame Training</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Animate.css CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  </head>
+
+  <body>
+    <nav class="animate__animated animate__fadeInDown">
+      <ul class="nav nav-tabs">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="risk.html">What is Risk?</a></li>
+        <li class="nav-item"><a class="nav-link active" href="training.html">Training</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="cart.html">
+            <img src="shopping-cart.png" alt="Shopping Cart" width="20" height="20"> Cart
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <h1 class="title animate__animated animate__fadeInDown animate__delay-1s">RiskFrame Training</h1>
+    <h2 class="animate__animated animate__fadeInDown animate__delay-2s">Find useful training materials for managing risk!</h2>
+    <h3 class="animate__animated animate__fadeInDown animate__delay-3s">Our Courses</h3>
+
+    <div class="row">
+      <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-4s">
+        <h4>Enterprise</h4>
+        <p>Perfect for large teams, this course provides a comprehensive overview of risk management and how to implement it in your organization.</p>
+        <button class="btn btn-primary animate__animated animate__fadeIn animate__delay-4s" onclick="addToCart('Enterprise Course', 999)">Buy Now</button>
+      </div>
+      <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-5s">
+        <h4>Growth</h4>
+        <p>Designed for medium-sized teams, this course provides practical advice on how to manage risk effectively and efficiently.</p>
+        <button class="btn btn-primary animate__animated animate__fadeIn animate__delay-5s" onclick="addToCart('Growth Course', 499)">Buy Now</button>
+      </div>
+      <div class="col-md-4 animate__animated animate__fadeInUp animate__delay-6s">
+        <h4>Starter</h4>
+        <p>Perfect for small teams, this course provides an introduction to risk management and how to get started with implementing it in your organization.</p>
+        <button class="btn btn-primary animate__animated animate__fadeIn animate__delay-6s" onclick="addToCart('Starter Course', 199)">Buy Now</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+<div class="footer animate__animated animate__fadeInUp animate__delay-7s">
+  <p style="text-align:center; margin-top:5rem;">Thank you for visiting RiskFrame! We hope you found our resources and training materials helpful in managing risk effectively.</p>
+</div>
+ 
+  </body>
+
+  </html>

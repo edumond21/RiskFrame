@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiskFrame Cart</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Animate.css CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  </head>
+
+  <body>
+    <nav class="animate__animated animate__fadeInDown">
+      <ul class="nav nav-tabs">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="risk.html">What is Risk?</a></li>
+        <li class="nav-item"><a class="nav-link" href="training.html">Training</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item">
+          <a class="nav-link active" href="cart.html">
+            <img src="shopping-cart.png" alt="Shopping Cart" width="20" height="20"> Cart
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <h1 class="title animate__animated animate__fadeInDown animate__delay-1s">RiskFrame Cart</h1>
+    <h2 class="animate__animated animate__fadeInDown animate__delay-2s">View your cart items!</h2>
+    
+    <ul id="cart-items" class="animate__animated"></ul>
+    <p id="total" class="animate__animated"></p>
+
+    <script src="script.js"></script>
+    <script>
+      // Optional: Animate cart items & total when updated
+      function animateCart() {
+        const items = document.getElementById("cart-items");
+        const total = document.getElementById("total");
+
+        items.classList.remove("animate__fadeIn");
+        total.classList.remove("animate__fadeIn");
+        void items.offsetWidth; // trigger reflow
+        void total.offsetWidth;
+        items.classList.add("animate__fadeIn");
+        total.classList.add("animate__fadeIn");
+      }
+
+      // Call animateCart() in your script.js whenever the cart updates
+    </script>
+     <button class="btn btn-primary animate__animated animate__fadeIn animate__delay-3s" onclick="alert('Checkout feature coming soon!')">Checkout</button>
+  </body>
+</html>
+
+   
